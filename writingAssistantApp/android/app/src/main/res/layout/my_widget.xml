@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="190dp"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- First Row -->
+    <LinearLayout
+        android:id="@+id/first_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <!-- Logo (25%) -->
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.15"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/onlylogo"
+            android:scaleType="centerCrop" />
+
+        <!-- Input Box (75%) -->
+        <!--        <EditText-->
+        <!--            android:id="@+id/input_box"-->
+        <!--            android:layout_width="0dp"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_weight="0.75"-->
+        <!--            android:hint="Enter text..."-->
+        <!--            android:inputType="text"-->
+        <!--            android:background="@drawable/grey_rounded_background"-->
+        <!--            android:paddingHorizontal="20dp"-->
+        <!--            android:paddingVertical="15dp" />-->
+        <!-- Other layout code remains unchanged -->
+
+        <!-- Input Box (75%) -->
+        <TextView
+            android:id="@+id/input_box"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.75"
+            android:text="Ask anything..."
+            android:textColor="#1e1e1e"
+            android:background="@drawable/grey_rounded_background"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="20dp" />
+
+    </LinearLayout>
+
+    <!-- Second Row -->
+    <LinearLayout
+        android:id="@+id/second_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/first_row"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <!-- Box 1 -->
+<!--        <FrameLayout-->
+<!--            android:layout_width="0dp"-->
+<!--            android:id="@+id/resume"-->
+<!--            android:layout_height="60dp"-->
+<!--            android:layout_weight="0.2"-->
+<!--            android:layout_marginEnd="8dp"-->
+<!--            android:background="@drawable/light_grey_rounded_corner"-->
+<!--            android:foreground="?android:attr/selectableItemBackground"-->
+<!--            android:gravity="center">-->
+
+<!--            &lt;!&ndash; Image for Box 1 &ndash;&gt;-->
+<!--            <ImageView-->
+<!--                android:layout_width="35dp"-->
+<!--                android:layout_height="35dp"-->
+<!--                android:src="@drawable/resumesicon"-->
+<!--                android:scaleType="centerInside"-->
+<!--                android:layout_gravity="center"-->
+<!--                />-->
+<!--        </FrameLayout>-->
+
+
+        <!-- Repeat similar layout for Boxes 2 to 5 with appropriate weights and image sources -->
+        <!-- Box 2 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:id="@+id/Summarizer"
+            android:layout_height="70dp"
+            android:layout_weight="0.2"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/light_grey_rounded_corner"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:gravity="center">
+            <!-- Image for Box 1 -->
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/summarizer_icon"
+                android:scaleType="centerInside"
+                android:layout_gravity="center"
+
+                />
+        </FrameLayout>
+        <!-- Box 3 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:id="@+id/scanText"
+            android:layout_height="70dp"
+            android:layout_weight="0.2"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/light_grey_rounded_corner"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:gravity="center">
+
+            <!-- Image for Box 1 -->
+            <ImageView
+                android:layout_gravity="center"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/src_assets_images_scantotext"
+                android:scaleType="centerInside"
+                />
+        </FrameLayout>
+        <!-- Box 4 -->
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:id="@+id/ppt"
+            android:layout_height="70dp"
+            android:layout_weight="0.2"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/light_grey_rounded_corner"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:gravity="center">
+
+            <!-- Image for Box 1 -->
+            <ImageView
+                android:layout_gravity="center"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/src_assets_images_pptgenerator"
+                android:scaleType="centerInside"
+                />
+        </FrameLayout>
+        <!-- Box 5 -->
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:id="@+id/nativePdf"
+            android:layout_height="70dp"
+            android:layout_weight="0.2"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/light_grey_rounded_corner"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:gravity="center">
+
+            <!-- Image for Box 1 -->
+            <ImageView
+                android:layout_gravity="center"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/pdftonativepdf"
+                android:scaleType="centerInside"
+                />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

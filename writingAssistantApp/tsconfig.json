@@ -1,0 +1,13 @@
+{
+  "extends": "@tsconfig/react-native/tsconfig.json",
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "jsx": "react-native",
+    "strict": true,
+    "esModuleInterop": true
+    // Add other necessary options based on your project
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/app/pages/tools/uploadFile"]
+}

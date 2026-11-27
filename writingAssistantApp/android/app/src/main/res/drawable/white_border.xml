@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Black background with 10% opacity -->
+    <solid android:color="#80000000" />
+     <!-- 80 is 50% opacity in hex -->
+    <corners android:bottomLeftRadius="18dp" android:bottomRightRadius="18dp" />
+</shape>

@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "prefabPath": "C:\\Users\\rabin\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.0.0\\f2702b5ca13df54e3ca92f29d6b403fb6285d8df\\cli-2.0.0-all.jar",
+  "packages": [
+    "C:\\Users\\rabin\\.gradle\\caches\\transforms-3\\b33fd76d1773f349d676cfa9f5e16d8a\\transformed\\jetified-react-android-0.72.6-debug\\prefab",
+    "C:\\Users\\rabin\\.gradle\\caches\\transforms-3\\756a281a5b23f3b4833f941eb408abb6\\transformed\\jetified-fbjni-0.3.0\\prefab",
+    "C:\\Users\\rabin\\.gradle\\caches\\transforms-3\\5edf633597f435c1eac0054b67dff8ba\\transformed\\jetified-hermes-android-0.72.6-debug\\prefab"
+  ]
+}

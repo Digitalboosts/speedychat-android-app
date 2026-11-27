@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SpeedyChat</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">This is an app widget description</string>
+    <string name="configure">Configure</string>
+    <string name="facebook_app_id">1011297383691583</string>
+    <string name="fb_login_protocol_scheme">fb1234</string>
+    <string name="facebook_client_token">c21bff3c5cfca14d11c803a5136fcc5c</string>
+</resources>

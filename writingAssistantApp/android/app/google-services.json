@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "703622964613",
+    "project_id": "expedichat-e997c",
+    "storage_bucket": "expedichat-e997c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703622964613:android:3cb5183fd7faa2adf9d0ec",
+        "android_client_info": {
+          "package_name": "com.writingassistantapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "703622964613-ufskljmobnkj2nq68g4h00lsot002qq9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.writingassistantapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "703622964613-kitf4h6f4k2slb6qad29uilglqmjdmp9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9WzknHlcw3ofFc0L08ESHZxOkCKnNE4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "703622964613-kitf4h6f4k2slb6qad29uilglqmjdmp9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
